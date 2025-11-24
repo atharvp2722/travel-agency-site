@@ -1,0 +1,17 @@
+/* Simple responsive CSS */
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin:0; color:#222; }
+.container { width:90%; max-width:1000px; margin:0 auto; }
+.site-header{ background:#0b72b9; color:white; padding:12px 0; }
+.site-header .brand{ display:inline-block; margin:0; font-size:1.4rem; }
+.site-header nav{ float:right; }
+.site-header nav a{ color:white; margin-left:18px; text-decoration:none; }
+.hero{ text-align:center; padding:56px 0; }
+.hero h2{ margin:0 0 8px; font-size:2rem; }
+.btn{ display:inline-block; margin-top:14px; padding:10px 18px; background:#ff7a59; color:white; text-decoration:none; border-radius:6px; }
+.features{ display:flex; gap:16px; margin-top:24px; }
+.card{ background:#f6f9fc; padding:18px; border-radius:8px; flex:1; }
+.grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin:18px 0; }
+.place{ background:#fafafa; padding:14px; border-radius:6px; }
+.site-footer{ background:#111; color:#ddd; padding:12px 0; text-align:center; margin-top:24px; }
+@media (max-width:700px){ .features{ flex-direction:column; } .site-header nav{ float:none; margin-top:8px; text-align:right; } }

@@ -1,0 +1,18 @@
+# Use the official lightweight nginx image to serve static files
+FROM nginx:stable-alpine
+
+
+# Remove default nginx content (optional)
+RUN rm -rf /usr/share/nginx/html/*
+
+
+# Copy site files into nginx's public folder
+COPY . /usr/share/nginx/html
+
+
+# Expose port 80
+EXPOSE 80
+
+
+# Start nginx
+CMD ["nginx", "-g", "daemon off;"]
